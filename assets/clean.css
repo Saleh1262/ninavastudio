@@ -44,9 +44,9 @@ body{background:var(--bg)!important;background-image:none!important;color:var(--
 .signup-btn:hover{background:var(--bg2)!important}
 
 /* product images: larger, one shape, one quiet grade */
-.proj-img{height:auto!important;aspect-ratio:3/4;background:var(--bg2)!important}
-.proj-img img{object-fit:cover;filter:contrast(1.04) saturate(1.03);transition:transform .9s cubic-bezier(.16,1,.3,1)}
-.project:hover .proj-img img{transform:scale(1.04)}
+.proj-img{height:auto!important;aspect-ratio:4/5;background:#fff!important}
+.proj-img img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important;filter:contrast(1.04) saturate(1.03)}
+.project:hover .proj-img img{transform:none!important}
 .project{background:var(--bg)!important}
 .project:hover{background:var(--bg2)!important}
 
