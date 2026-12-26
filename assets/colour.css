@@ -1,0 +1,13 @@
+/* NINAVA colour lift (26 Dec 2026): original layout, one accent colour.
+   To change the accent, edit the two values below. */
+:root{--accent:#FF2E63;--accent-light:#FF5C86}
+html.accent-orange{--accent:#FF6A13;--accent-light:#FF8A45}
+html.accent-blue{--accent:#2F7BFF;--accent-light:#5C97FF}
+.hero-h1 .italic,.hero-h1 em,.s-h2 em,.booking-h2 em,.signup-h em{color:var(--accent)!important}
+.nav-cta,.cta-btn,.cal-btn,.submit-btn,.mobile-nav .mob-cta{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+.nav-cta:hover,.cta-btn:hover,.cal-btn:hover,.submit-btn:hover,.mobile-nav .mob-cta:hover{background:var(--cream)!important;border-color:var(--cream)!important;color:#16130f!important}
+.hero-cta{color:var(--accent)!important}
+.hero-cta::after{background:var(--accent)!important}
+.stat-val,.cred-val,.price,.ps-val{color:var(--accent)}
+/* About: whole photo, never cropped */
+.profile-img{aspect-ratio:auto!important;height:auto!important;object-fit:contain!important}
