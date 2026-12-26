@@ -267,8 +267,8 @@ body:not(:hover) #cursor,body:not(:hover) #cursor-ring{opacity:0}
   :root{--nav-h:64px}
   .hero{grid-template-columns:1fr;min-height:auto;padding-top:calc(var(--nav-h) + 3.5rem);gap:0}
   .hero-num{top:calc(var(--nav-h) + 1rem);right:auto;left:var(--pad)}
-  .hero-art{order:-1;margin:0 -10vw 1rem;max-height:46vh}
-  .hero-art img{max-height:46vh;width:auto}
+  .hero-art{order:-1;margin:1.5rem 0 1.25rem;justify-content:flex-start}
+  .hero-art img{max-height:24vh;width:auto}
   .hero-bottom{grid-template-columns:1fr;gap:2rem}
   .disciplines-layout,.profile,.origin-grid,.booking-wrap{grid-template-columns:1fr}
   .disciplines-left{position:static}
