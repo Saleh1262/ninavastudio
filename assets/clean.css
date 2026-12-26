@@ -43,3 +43,6 @@ body{background:var(--bg)!important;background-image:none!important;color:var(--
 .nav-cta:hover,.cta-btn:hover,.cal-btn:hover,.submit-btn:hover,.mobile-nav .mob-cta:hover{background:var(--cream)!important;border-color:var(--cream)!important;color:#fff!important}
 .signup-btn:hover{background:var(--bg2)!important}
 /* portfolio image boxes: exactly the original (360px desktop, 160px tablet, 140px phone, cover) */
+
+/* no custom cursor dot or ring (Saleh) */
+#cursor,#cursor-ring{display:none!important}
