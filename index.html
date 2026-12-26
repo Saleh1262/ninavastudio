@@ -15,8 +15,8 @@
   --bg3:#221e18;
   --cream:#F5EDD8;
   --cream2:#c9bda8;
-  --bronze:#b07d45;
-  --bronze-light:#c8944f;
+  --bronze:#FF2E63;
+  --bronze-light:#FF5C86;
   --muted:#c8b99a;
   --dim:#8a7a66;
   --rule:#2a231a;
@@ -146,7 +146,7 @@ body{background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.or
 
 /* ── CURSOR ── */
 #cursor{position:fixed;width:8px;height:8px;border-radius:50%;background:var(--bronze);pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .2s,height .2s,opacity .2s;mix-blend-mode:screen}
-#cursor-ring{position:fixed;width:36px;height:36px;border-radius:50%;border:1px solid rgba(176,125,69,.4);pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .3s,height .3s,border-color .3s}
+#cursor-ring{position:fixed;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,46,99,.4);pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .3s,height .3s,border-color .3s}
 body:not(:hover) #cursor,body:not(:hover) #cursor-ring{opacity:0}
 
 /* ── ANIMATIONS ── */
@@ -196,7 +196,7 @@ body:not(:hover) #cursor,body:not(:hover) #cursor-ring{opacity:0}
   gtag('js', new Date());
   gtag('config', 'G-ZYPRK4JWPN');
 </script>
-<link rel="stylesheet" href="assets/hybrid.css?v=2">
+<link rel="stylesheet" href="assets/colour.css?v=1">
 </head>
 <body>
 
@@ -354,11 +354,11 @@ document.addEventListener('mousemove',function(e){
 document.querySelectorAll('a,button,.disc,.project,.service,.stat').forEach(function(el){
   el.addEventListener('mouseenter',function(){
     cur.style.width='14px';cur.style.height='14px';
-    ring.style.width='52px';ring.style.height='52px';ring.style.borderColor='rgba(176,125,69,.7)';
+    ring.style.width='52px';ring.style.height='52px';ring.style.borderColor='rgba(255,46,99,.7)';
   });
   el.addEventListener('mouseleave',function(){
     cur.style.width='8px';cur.style.height='8px';
-    ring.style.width='36px';ring.style.height='36px';ring.style.borderColor='rgba(176,125,69,.4)';
+    ring.style.width='36px';ring.style.height='36px';ring.style.borderColor='rgba(255,46,99,.4)';
   });
 });
 
