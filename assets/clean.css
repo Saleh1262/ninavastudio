@@ -42,16 +42,4 @@ body{background:var(--bg)!important;background-image:none!important;color:var(--
 .nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
 .nav-cta:hover,.cta-btn:hover,.cal-btn:hover,.submit-btn:hover,.mobile-nav .mob-cta:hover{background:var(--cream)!important;border-color:var(--cream)!important;color:#fff!important}
 .signup-btn:hover{background:var(--bg2)!important}
-
-/* product images: larger, one shape, one quiet grade */
-.proj-img{height:auto!important;aspect-ratio:4/5;background:#fff!important}
-.proj-img img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important;filter:contrast(1.04) saturate(1.03)}
-.project:hover .proj-img img{transform:none!important}
-.project{background:var(--bg)!important}
-.project:hover{background:var(--bg2)!important}
-
-/* gallery grid: white space between pieces instead of grey bands */
-.grid{background:var(--bg)!important;gap:4rem 2rem!important}
-.project,.project:hover{background:var(--bg)!important}
-.proj-body,.proj-info{padding-left:0!important;padding-right:0!important}
-@media(max-width:900px){.grid{gap:2.5rem 1.25rem!important;padding-left:var(--pad)!important;padding-right:var(--pad)!important}}
+/* portfolio image boxes: exactly the original (360px desktop, 160px tablet, 140px phone, cover) */

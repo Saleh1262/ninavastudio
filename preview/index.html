@@ -192,7 +192,7 @@ body:not(:hover) #cursor,body:not(:hover) #cursor-ring{opacity:0}
 </style>
 
 <link rel="stylesheet" href="assets/colour.css?v=2">
-<link rel="stylesheet" href="assets/clean.css?v=4">
+<link rel="stylesheet" href="assets/clean.css?v=5">
 <script id="accent-switch">(function(){var m=location.search.match(/accent=(\w+)/);if(m)document.documentElement.classList.add("accent-"+m[1]);})();</script>
 <style id="home-images">
 .hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center}
@@ -207,9 +207,9 @@ body:not(:hover) #cursor,body:not(:hover) #cursor-ring{opacity:0}
 .work-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:3rem}
 .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4rem 2.5rem}
 .work-item{display:block;text-decoration:none;color:inherit}
-.work-img{aspect-ratio:4/3;background:#fff;display:flex;align-items:center;justify-content:center}
-.work-img img{width:100%;height:100%;object-fit:contain;display:block;transition:opacity .3s}
-.work-item:hover .work-img img{opacity:.85}
+.work-img{height:360px;overflow:hidden;background:var(--bg3)}
+.work-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.work-item:hover .work-img img{transform:scale(1.04)}
 .work-item:hover .work-cap{color:var(--accent)}
 .disc-body,.disciplines-intro{display:none}
 .disc{padding-top:2rem!important;padding-bottom:2rem!important}
@@ -217,7 +217,9 @@ body:not(:hover) #cursor,body:not(:hover) #cursor-ring{opacity:0}
  .hero-inner{grid-template-columns:1fr;gap:2.5rem;padding-top:4.5rem}
  .work-grid{grid-template-columns:1fr 1fr;gap:2.5rem 1.25rem}
  .work{padding-bottom:5rem}
+ .work-img{height:160px}
 }
+@media(max-width:500px){.work-img{height:140px}}
 </style>
 </head>
 <body>
