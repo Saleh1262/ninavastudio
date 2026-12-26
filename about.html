@@ -354,8 +354,8 @@ document.querySelectorAll('.nav-cta,.cta-btn,.mob-cta').forEach(function(btn){
 /* ── STAT COUNTER ── */
 function countUp(el){
   var raw=el.textContent.trim();var num=parseFloat(raw.replace(/[^0-9.]/g,''));if(isNaN(num))return;
-  var suffix=raw.match(/[^0-9.]*$/)[0];var start=null,dur=1400;
-  function step(ts){if(!start)start=ts;var p=Math.min((ts-start)/dur,1);var ease=1-Math.pow(1-p,3);el.textContent=Math.floor(ease*num)+suffix;if(p<1)requestAnimationFrame(step);}
+  var prefix=raw.match(/^[^0-9]*/)[0];var suffix=raw.match(/[^0-9.]*$/)[0];var start=null,dur=1400;
+  function step(ts){if(!start)start=ts;var p=Math.min((ts-start)/dur,1);var ease=1-Math.pow(1-p,3);el.textContent=prefix+Math.floor(ease*num)+suffix;if(p<1)requestAnimationFrame(step);}
   requestAnimationFrame(step);
 }
 var statObs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.querySelectorAll('.stat-val').forEach(countUp);statObs.unobserve(e.target);}});},{threshold:.3});
