@@ -203,7 +203,7 @@ window.addEventListener('scroll',function(){document.getElementById('site-nav').
 
 /* ── HERO PARALLAX ── */
 var heroH1=document.querySelector('.hero-h1');
-window.addEventListener('scroll',function(){if(window.innerWidth<900)return;heroH1.style.transform='translateY('+window.scrollY*.2+'px)';},{passive:true});
+window.addEventListener('scroll',function(){return;},{passive:true});
 
 /* ── MAGNETIC BUTTONS ── */
 document.querySelectorAll('.nav-cta,.cta-btn,.mob-cta').forEach(function(btn){
